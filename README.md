@@ -6,30 +6,38 @@
 ### ♠️ Poker Adaptive Opponent Model ♠️
 
 **Problem:**  
-Static poker policies may perform well against one playing style but fail against another. This project investigates whether online opponent classification and switching between specialized reinforcement-learning policies improves performance over a fixed general policy in heads-up Texas Hold'em.
+A fixed poker policy may perform differently against different playing styles. This project investigates whether online opponent classification and switching between pretrained specialist policies can improve performance over a single general policy in simplified heads-up Texas Hold’em.
 
 **Approach:**  
 - Built an experimental framework on top of PyPokerEngine
 - Implemented tabular Monte Carlo, Q-learning, SARSA and Double Q-learning
-- Trained one general policy and specialists for tight, aggressive and calling opponents
-- Developed an adaptive agent that classifies opponents during play and selects an appropriate specialist policy
-- Compared adaptive agents with fixed general policies, family-informed Oracle agents and simple sanity baselines
+- Trained a general policy and three specialists for tight, aggressive and calling opponents for each algorithm and training seed
+- Developed a rule-based opponent classifier and adaptive policy selection, with a general-policy fallback for unknown or unclassified opponents
+- Compared adaptive agents with general policies, family-informed Oracle agents and deterministic baselines
 - Evaluated training opponents, unseen variants, stress-test strategies and learned agents in cross-play
-- Created a frozen, multi-seed protocol using paired evaluations and seed-level confidence intervals
-- Implemented a fail-fast, resumable pipeline for training, evaluation, validation and automatic report generation
-- Added classifier-quality, seed-stability and learning-curve diagnostics
+- Used fixed experiment configurations, frozen models during evaluation, paired comparisons and seed-level confidence intervals
+- Implemented a fail-fast, resumable pipeline with validation, automatic reports, learning curves and classifier-quality and seed-stability diagnostics
 
 **Tech Stack:**  
 Python, NumPy, Pandas, SciPy, PyPokerEngine, Matplotlib, pytest, Ruff
 
-**Current Status and Preliminary Findings:**  
-- The complete verification pipeline finished successfully, executing all 33 training, evaluation and reporting stages
-- Q-learning achieved the strongest preliminary average performance among adaptive agents
-- The classifier is highly accurate when it identifies an opponent, although coverage is lower against aggressive variants
-- Adaptive agents generally remain close to the family-informed Oracle, suggesting that policy quality is a larger limitation than switching cost
-- Verification has not yet established a broad statistically significant advantage of adaptation over fixed general policies
-- Diagnostic experiments identified benchmark limitations, including vulnerability to `always_raise`, saturated results against tight opponents and positional asymmetry in the poker engine
-- Final conclusions will be based on the frozen 10,000-episode, five-seed experiment
+**Completed Evaluation:**
+- Trained 80 policy models across four algorithms, four policy types and five training seeds
+- Used 10,000 full games per model, with each game containing up to 100 hands
+- Evaluated final learned agents using 1,000 games per matchup and training seed
+- Completed all 33 stages of the training and initial evaluation pipeline and all 28 stages of the extended evaluation pipeline
+
+**Key Findings:**  
+- Adaptation benefited selected matchups, particularly against calling opponents. Three of four training-opponent macro comparisons supported adaptation without multiplicity correction, but none remained statistically significant after Holm correction.
+- No systematic adaptation advantage carried over to the three unseen opponent variants.
+- Q-learning achieved the highest macro-average profit in both cross-play groups. No algorithm performed best across all experimental settings.
+- Classifier accuracy exceeded 98% among decisions assigned to a known opponent family. Coverage ranged from 76.52% to 97.60% across the six scripted opponents.
+- All four main Oracle–adaptive confidence intervals included zero. This comparison did not establish equivalence or isolate the effects of classification errors, recognition delay and policy switching.
+- Stress tests revealed limited robustness against always_raise, while tight opponents produced near-ceiling results that offered little differentiation between agents.
+
+**Limitations:**
+
+Findings are specific to the simplified environment and tested opponents. Limitations include five training seeds, unequal hand counts under fixed game budgets, cross-play restricted to matching seeds, and known engine issues involving postflop action order and some showdown ties.
 
 🔗 [View Project](https://github.com/pawel00wypych/poker-adaptive-opponent-model)
 <br><br>
