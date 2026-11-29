@@ -44,11 +44,8 @@ Findings are specific to the simplified environment and tested opponents. Limita
 
 ## Algorithmic problems
 <p align="left">
-  <a href="https://leetcode.com/u/pawel00wypych/" target="_blank">
-    <img src="https://leetcard.jacoblin.cool/pawel00wypych?theme=dark&font=Inter" height="150" alt="LeetCode Stats" />
-  </a>
   <a href="https://github.com/pawel00wypych/neetcode-submissions-pawel00wypych">
-    <img width="338" height="294" alt="image" src="https://github.com/user-attachments/assets/1ec2195f-15e4-405c-b6bc-99f9cfa998a2" />
+    <img width="399" height="260" alt="image" src="https://github.com/user-attachments/assets/e7893a4b-fedd-4894-a662-fe5b856eafa3" />
   </a>
 </p>
 <br><br>
@@ -87,24 +84,13 @@ Findings are specific to the simplified environment and tested opponents. Limita
         <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40"/>
       </a>
     </td>
-    <td align="center"><strong>Frontend</strong><br><br>
-      <a href="https://reactjs.org/" target="_blank">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="40"/>
-      </a>
-      <a href="https://www.w3.org/html/" target="_blank">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40"/>
-      </a>
-      <a href="https://www.w3schools.com/css/" target="_blank">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40"/>
-      </a>
-    </td>
   </tr>
 </table>
 <br><br>
 
 ## Education
 
-- 🎓 MSc in Data Science (2025 – present)  
+- 🎓 MSc in Data Science (2025 – 2026)
   Cracow University of Technology
 
 - 🎓 BSc in Computer Science (2020 – 2024)  
