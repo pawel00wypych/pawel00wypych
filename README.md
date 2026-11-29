@@ -90,7 +90,7 @@ Findings are specific to the simplified environment and tested opponents. Limita
 
 ## Education
 
-- 🎓 MSc in Data Science (2025 – 2026)
+- 🎓 MSc in Data Science (2025 – 2026)  
   Cracow University of Technology
 
 - 🎓 BSc in Computer Science (2020 – 2024)  
