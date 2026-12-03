@@ -96,9 +96,3 @@ Findings are specific to the simplified environment and tested opponents. Limita
 - 🎓 BSc in Computer Science (2020 – 2024)  
   Cracow University of Technology
 <br><br>
-
-## Connect with me
-<p align="left">
-<a href="https://linkedin.com/in/wypych-pawel" target="blank">
-  <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/wypych-pawel" height="60" width="70" /></a>
-</p>
