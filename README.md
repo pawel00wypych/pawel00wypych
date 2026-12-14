@@ -39,37 +39,70 @@ Local AI-assisted application for analysing and evaluating Polish essays using l
 <br><br>
 
 ## Languages and Tools
+
 <table>
   <tr>
-    <td align="center"><strong>Languages</strong><br><br>
-      <a href="https://www.python.org" target="_blank">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40"/>
+    <td align="center">
+      <strong>Languages</strong><br><br>
+      <a href="https://www.python.org">
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" alt="Python"/>
       </a>
-      <a href="https://www.java.com" target="_blank">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40"/>
+      <a href="https://www.java.com">
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" alt="Java"/>
       </a>
-    </td>
-    <td align="center"><strong>Data & ML</strong><br><br>
-      <a href="https://pandas.pydata.org/" target="_blank">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="40"/>
-      </a>
-      <a href="https://scikit-learn.org/" target="_blank">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="40"/>
+      <br><br>
+      <a href="https://www.w3schools.com/sql/">
+          <img src="https://img.shields.io/badge/SQL-4479A1?style=flat" alt="SQL"/>
       </a>
     </td>
-    <td align="center"><strong>Databases</strong><br><br>
-      <a href="https://www.postgresql.org" target="_blank">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="40"/>
+    <td align="center">
+      <strong>Backend</strong><br><br>
+      <a href="https://fastapi.tiangolo.com/">
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" width="40" alt="FastAPI"/>
+      </a>
+      <a href="https://kafka.apache.org/">
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apachekafka/apachekafka-original.svg" width="40" alt="Apache Kafka"/>
+      </a>
+      <br><br>
+      <a href="https://docs.pydantic.dev/">
+          <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat&logo=pydantic&logoColor=white" alt="Pydantic"/>
       </a>
     </td>
-    <td align="center"><strong>DevOps</strong><br><br>
-      <a href="https://www.docker.com/" target="_blank">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="40"/>
+    <td align="center">
+      <strong>Data & ML</strong><br><br>
+      <a href="https://numpy.org/">
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="40" alt="NumPy"/>
       </a>
-      <a href="https://www.linux.org/" target="_blank">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40"/>
+      <a href="https://pandas.pydata.org/">
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="40" alt="Pandas"/>
+      </a>
+      <a href="https://scikit-learn.org/">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="40" alt="Scikit-learn"/>
+      </a>
+      <a href="https://scipy.org/">
+        <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat&logo=scipy&logoColor=white" alt="SciPy"/>
+      </a>
+    </td>
+    <td align="center">
+      <strong>Databases</strong><br><br>
+      <a href="https://www.postgresql.org/">
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="40" alt="PostgreSQL"/>
+      </a>
+    </td>
+    <td align="center">
+      <strong>Tools & Infrastructure</strong><br><br>
+      <a href="https://git-scm.com/">
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40" alt="Git"/>
+      </a>
+      <a href="https://www.docker.com/">
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="40" alt="Docker"/>
+      </a>
+      <a href="https://aws.amazon.com/">
+        <img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white" alt="AWS"/>
+      </a>
+      <a href="https://www.linux.org/">
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40" alt="Linux"/>
       </a>
     </td>
   </tr>
 </table>
-<br><br>
