@@ -3,43 +3,31 @@
 <br><br>
 
 ## Featured Projects
-### ♠️ Poker Adaptive Opponent Model ♠️
 
-**Problem:**  
-A fixed poker policy may perform differently against different playing styles. This project investigates whether online opponent classification and switching between pretrained specialist policies can improve performance over a single general policy in simplified heads-up Texas Hold’em.
+### ♠️ [Poker Adaptive Opponent Model](https://github.com/pawel00wypych/poker-adaptive-opponent-model)
 
-**Approach:**  
-- Built an experimental framework on top of PyPokerEngine
-- Implemented tabular Monte Carlo, Q-learning, SARSA and Double Q-learning
-- Trained a general policy and three specialists for tight, aggressive and calling opponents for each algorithm and training seed
-- Developed a rule-based opponent classifier and adaptive policy selection, with a general-policy fallback for unknown or unclassified opponents
-- Compared adaptive agents with general policies, family-informed Oracle agents and deterministic baselines
-- Evaluated training opponents, unseen variants, stress-test strategies and learned agents in cross-play
-- Used fixed experiment configurations, frozen models during evaluation, paired comparisons and seed-level confidence intervals
-- Implemented a fail-fast, resumable pipeline with validation, automatic reports, learning curves and classifier-quality and seed-stability diagnostics
+Experimental reinforcement learning system that classifies opponent behaviour and dynamically selects specialized poker strategies.
 
-**Tech Stack:**  
-Python, NumPy, Pandas, SciPy, PyPokerEngine, Matplotlib, pytest, Ruff
+**Technologies:** Python, NumPy, Pandas, SciPy, PyPokerEngine, pytest
 
-**Completed Evaluation:**
-- Trained 80 policy models across four algorithms, four policy types and five training seeds
-- Used 10,000 full games per model, with each game containing up to 100 hands
-- Evaluated final learned agents using 1,000 games per matchup and training seed
-- Completed all 33 stages of the training and initial evaluation pipeline and all 28 stages of the extended evaluation pipeline
+**Skills:** Reinforcement Learning (Q-learning, SARSA, Monte Carlo, Double Q-learning), opponent modelling, algorithm design, experimental design, statistical evaluation, automated pipelines.
 
-**Key Findings:**  
-- Adaptation benefited selected matchups, particularly against calling opponents. Three of four training-opponent macro comparisons supported adaptation without multiplicity correction, but none remained statistically significant after Holm correction.
-- No systematic adaptation advantage carried over to the three unseen opponent variants.
-- Q-learning achieved the highest macro-average profit in both cross-play groups. No algorithm performed best across all experimental settings.
-- Classifier accuracy exceeded 98% among decisions assigned to a known opponent family. Coverage ranged from 76.52% to 97.60% across the six scripted opponents.
-- All four main Oracle–adaptive confidence intervals included zero. This comparison did not establish equivalence or isolate the effects of classification errors, recognition delay and policy switching.
-- Stress tests revealed limited robustness against always_raise, while tight opponents produced near-ceiling results that offered little differentiation between agents.
+### ✈️ [GNSS / ADS-B Spoofing Detection](https://github.com/pawel00wypych/git-happens)
 
-**Limitations:**
+Data-driven system for detecting GNSS spoofing and anomalies in aircraft navigation data using machine learning and signal-derived features.
 
-Findings are specific to the simplified environment and tested opponents. Limitations include five training seeds, unequal hand counts under fixed game budgets, cross-play restricted to matching seeds, and known engine issues involving postflop action order and some showdown ties.
+**Technologies:** Python, FastAPI, scikit-learn, Pandas, NumPy, GNSS-SDR, Plotly, Folium, Docker
 
-🔗 [View Project](https://github.com/pawel00wypych/poker-adaptive-opponent-model)
+**Skills:** Backend development, REST APIs, data processing, feature engineering, signal processing, anomaly detection, machine learning model evaluation, data visualization.
+
+### 🤖 [ESSAy Grader PL](https://github.com/pawel00wypych/ESSAy_grader_pl)
+
+Local AI-assisted application for analysing and evaluating Polish essays using language models and automated language validation.
+
+**Technologies:** Python, Streamlit, Pydantic, Ollama, Bielik 7B, LanguageTool, sentence-transformers
+
+**Skills:** LLM integration, prompt engineering, semantic search, document processing (PDF/DOCX), data validation, automated evaluation workflows, human-in-the-loop systems.
+
 <br><br>
 
 ## Algorithmic problems
