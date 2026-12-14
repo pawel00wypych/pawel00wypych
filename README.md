@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Paweł Wypych</h1>
-<h3 align="center">Data Science MSc student specializing in Machine Learning, Algorithms, and data-driven systems.</h3>
+<h3 align="center">I build Python applications and data-driven systems, focusing on backend development, automation, and applied machine learning.</h3>
 <br><br>
 
 ## Featured Projects
@@ -74,8 +74,6 @@ Findings are specific to the simplified environment and tested opponents. Limita
         <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="40"/>
       </a>
     </td>
-  </tr>
-  <tr>
     <td align="center"><strong>DevOps</strong><br><br>
       <a href="https://www.docker.com/" target="_blank">
         <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="40"/>
