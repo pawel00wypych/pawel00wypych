@@ -33,7 +33,7 @@ Local AI-assisted application for analysing and evaluating Polish essays using l
 ## Algorithmic problems
 <p align="left">
   <a href="https://github.com/pawel00wypych/neetcode-submissions-pawel00wypych">
-    <img width="399" height="260" alt="image" src="https://github.com/user-attachments/assets/e7893a4b-fedd-4894-a662-fe5b856eafa3" />
+    <img width="310" height="211" alt="image" src="https://github.com/user-attachments/assets/128b6da1-5968-485d-aa60-1f5c52bd5d10" />
   </a>
 </p>
 <br><br>
